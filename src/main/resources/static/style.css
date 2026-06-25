@@ -1,0 +1,41 @@
+body {
+    font-family: 'Segoe UI', sans-serif;
+    background: #121212;
+    color: #fff;
+    padding: 40px;
+}
+
+h1 {
+    color: #00adb5;
+    text-align: center;
+}
+
+.catalog {
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    flex-wrap: wrap;
+    margin-top: 30px;
+}
+
+.card {
+    background: #1e1e1e;
+    border: 1px solid #333;
+    border-radius: 8px;
+    padding: 20px;
+    width: 250px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+}
+
+.price {
+    color: #00adb5;
+    font-size: 18px;
+    font-weight: bold;
+    margin-top: 10px;
+}
+
+.desc {
+    color: #bbb;
+    font-size: 14px;
+    min-height: 40px;
+}

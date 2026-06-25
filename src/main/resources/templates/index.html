@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title>Мой Маркетплейс - Каталог</title>
+    <link rel="stylesheet" th:href="@{/style.css}">
+</head>
+<body>
+
+<h1>Каталог Девайсов</h1>
+
+<div class="catalog">
+    <div class="card" th:each="product : ${products}">
+        <h3 th:text="${product.name}">Название товара</h3>
+        <p class="desc" th:text="${product.description}">Описание</p>
+        <div class="price" th:text="${product.price} + ' BYN'">0.00 BYN</div>
+    </div>
+</div>
+
+</body>
+</html>
